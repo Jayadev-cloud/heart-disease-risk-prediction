@@ -93,8 +93,3 @@ Response:
 ## Tech Stack
 Python, Pandas, NumPy, Scikit-learn, XGBoost, FastAPI, Uvicorn, Pydantic, Joblib
 
-## Resume Bullet
-> Built and deployed a Heart Disease Risk Prediction system on the Framingham dataset
-> (4,240 patients): trained and compared 5 ML classifiers (Logistic Regression, Decision
-> Tree, Random Forest, SVM, XGBoost), tuned the best model with GridSearchCV, and served
-> real-time predictions via a FastAPI REST endpoint.
